@@ -110,7 +110,7 @@ def sidebar_nav():
             go(page_name)
 
     st.sidebar.markdown("---")
-    st.sidebar.caption("Built with Streamlit + Gemini + NLP")
+    st.sidebar.caption("Built by Lakshya 💖")
 
 def inject_css():
     st.markdown("""
@@ -123,6 +123,16 @@ def inject_css():
         .stApp {
             background-color: #0B0F19;
             font-family: 'Inter', sans-serif;
+        }
+                
+        header[data-testid="stHeader"] {
+            background-color: transparent !important;
+            background: transparent !important;
+        }
+
+        div[data-testid="stDecoration"] {
+            background: transparent !important;
+            display: none !important;
         }
 
         .block-container {
