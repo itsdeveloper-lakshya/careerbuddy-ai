@@ -1,0 +1,49 @@
+{
+"AI/ML Engineer": [
+"Python",
+"Machine Learning",
+"Deep Learning",
+"TensorFlow",
+"PyTorch",
+"SQL",
+"Git",
+"Docker",
+"Data Structures",
+"Pandas",
+"NumPy"
+],
+
+"Data Analyst": [
+"Python",
+"SQL",
+"Excel",
+"Power BI",
+"Tableau",
+"Statistics",
+"Pandas",
+"Data Visualization"
+],
+
+"Frontend Developer": [
+"HTML",
+"CSS",
+"JavaScript",
+"React",
+"Git",
+"Bootstrap",
+"REST API"
+],
+
+"Full Stack Developer": [
+"HTML",
+"CSS",
+"JavaScript",
+"React",
+"Node.js",
+"Express",
+"MongoDB",
+"SQL",
+"Git",
+"REST API"
+]
+}
